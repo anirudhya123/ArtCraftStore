@@ -1,0 +1,6 @@
+{
+  "name": "ArtCraft Store",
+  "description": "A premium online gallery and e-commerce platform for unique, handmade paintings, crafts, resin art, and personalized gifts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
